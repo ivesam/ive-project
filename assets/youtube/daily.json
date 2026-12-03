@@ -535,6 +535,13 @@
             "source_language": "en"
           },
           "comment_status": "available"
+        },
+        {
+          "date": "2026-12-04",
+          "captured_at": "2026-12-03T16:57:20.249119+00:00",
+          "views": 1700570,
+          "top_comment": null,
+          "comment_status": "no_comments"
         }
       ]
     },
@@ -1002,6 +1009,13 @@
             "source_language": "en"
           },
           "comment_status": "available"
+        },
+        {
+          "date": "2026-12-04",
+          "captured_at": "2026-12-03T16:57:20.249119+00:00",
+          "views": 1239139,
+          "top_comment": null,
+          "comment_status": "no_comments"
         }
       ]
     }
