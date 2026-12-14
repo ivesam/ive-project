@@ -605,6 +605,13 @@
           "views": 1703777,
           "top_comment": null,
           "comment_status": "no_comments"
+        },
+        {
+          "date": "2026-12-14",
+          "captured_at": "2026-12-14T05:22:15.736140+00:00",
+          "views": 1704094,
+          "top_comment": null,
+          "comment_status": "no_comments"
         }
       ]
     },
@@ -1140,6 +1147,13 @@
           "date": "2026-12-13",
           "captured_at": "2026-12-13T05:45:26.991401+00:00",
           "views": 1243695,
+          "top_comment": null,
+          "comment_status": "no_comments"
+        },
+        {
+          "date": "2026-12-14",
+          "captured_at": "2026-12-14T05:22:15.736140+00:00",
+          "views": 1244179,
           "top_comment": null,
           "comment_status": "no_comments"
         }
